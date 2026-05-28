@@ -2,12 +2,12 @@
    Ma ToDo — styles de l'application
    ============================================================ */
 
-/* Couleur principale du thème (orange) */
+/* Couleur principale du thème (bleu) */
 :root {
     --f7-theme-color: #16d4bb;
-    --f7-theme-color-rgb: 232, 89, 12;
-    --f7-theme-color-shade: #db15ba;
-    --f7-theme-color-tint: #6f08cf7e;
+    --f7-theme-color-rgb: 22, 212, 187;
+    --f7-theme-color-shade: #14b8a6;
+    --f7-theme-color-tint: #19e0c9;
 }
 
 .page-content {
